@@ -1681,10 +1681,9 @@ a.contact__item:hover {
   gap: 12px;
 }
 .risk-list li {
-  display: flex;
-  align-items: flex-start;
-  gap: 14px;
-  padding: 16px 20px;
+  display: block;
+  position: relative;
+  padding: 16px 20px 16px 41px;
   background: var(--white);
   border: 1px solid var(--hairline);
   border-radius: var(--radius-lg);
@@ -1707,7 +1706,9 @@ a.contact__item:hover {
   min-width: 7px;
   border-radius: 50%;
   background: var(--copper);
-  margin-top: 8px;
+  position: absolute;
+  left: 20px;
+  top: 24px;
 }
 .risk-list li strong {
   color: var(--navy-900);
@@ -2050,4 +2051,25 @@ a.contact__item:hover {
   color: var(--text-mid);
   line-height: 1.5;
   margin: 0;
+}
+
+/* Links dentro do texto dos artigos: visíveis e acessíveis */
+.risk-list li a,
+.alert-box a,
+.container--narrow .reveal > p a {
+  color: var(--navy-900);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--copper);
+  text-underline-offset: 3px;
+}
+.section--dark .risk-list li a,
+.section--dark .alert-box a,
+.section--dark .container--narrow .reveal > p a {
+  color: var(--cream);
+}
+.risk-list li a:hover,
+.alert-box a:hover,
+.container--narrow .reveal > p a:hover {
+  color: var(--copper-dark);
 }
